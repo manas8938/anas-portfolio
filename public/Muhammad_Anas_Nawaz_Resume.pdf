@@ -1,567 +1,104 @@
 %PDF-1.4
-%âãÏÓ
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/Producer (pypdf)
-/Title (Muhammad Anas Nawaz \055 Resume)
+/F1 2 0 R /F2 3 0 R /F3 7 0 R
 >>
 endobj
 2 0 obj
 <<
-/Type /Pages
-/Count 2
-/Kids [ 4 0 R 10 0 R ]
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Type /Catalog
-/Pages 2 0 R
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
-/Contents 5 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Resources <<
-/Font <<
-/F1 6 0 R
-/F1-0 7 0 R
-/F2 8 0 R
-/F3 9 0 R
->>
-/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
-/Annots [ 13 0 R 14 0 R 15 0 R ]
-/Parent 2 0 R
+/A <<
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/muhammad-anas-nawaz-9730a8287/)
+>> /Border [ 0 0 0 ] /Rect [ 355.1674 794.8098 379.3594 802.4898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
-/Length 10289
+/A <<
+/S /URI /Type /Action /URI (https://github.com/manas8938)
+>> /Border [ 0 0 0 ] /Rect [ 384.5818 794.8098 404.4986 802.4898 ] /Subtype /Link /Type /Annot
 >>
-stream
-q
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 49.2 781.4898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 129.4668 0 Td (MUHAMMAD ANAS NAWAZ) Tj T* -129.4668 0 Td ET
-Q
-Q
-q
-1 0 0 1 49.2 767.4898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL 57.8088 0 Td (Peshawar, Pakistan | anakxofficial@gmail.com | +92 302 9125349 | LinkedIn | GitHub | Portfolio) Tj T* -57.8088 0 Td ET
-Q
-Q
-q
-1 0 0 1 49.2 747.4898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PROFESSIONAL SUMMARY) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 745.7898 cm
-q
-.7 w
-1 J
-0 0 0 RG
-n 0 0 m 496.8756 0 l S
-Q
-Q
-q
-1 0 0 1 49.2 674.3898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 59.3 Tm /F1 9.1 Tf 11.4 TL (Full-Stack Software Engineer with 3+ years of experience building and shipping production SaaS, e-commerce, and) Tj T* (backend systems for international and local clients, using NestJS, Node.js, React, Next.js, Flutter, PostgreSQL, Redis, and) Tj T* (Oracle Cloud. Built and launched MIKNAZ, a production fintech voucher platform for the Saudi market, owning it end to end) Tj T* (from architecture and security through payments, load testing, deployment, and ongoing operations. Also delivered the Jutt) Tj T* (Mart and HS Beauty e-commerce platforms for the Pakistan market. Works fully remote and async across time zones, with) Tj T* (direct client communication, requirement gathering, and full delivery ownership.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 654.3898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (TECHNICAL SKILLS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 652.6898 cm
-q
-.7 w
-1 J
-0 0 0 RG
-n 0 0 m 496.8756 0 l S
-Q
-Q
-q
-1 0 0 1 49.2 638.2898 cm
-q
-BT 1 0 0 1 0 2.3 Tm 11.4 TL /F2 9.1 Tf 0 0 0 rg (Languages:) Tj /F1 9.1 Tf ( TypeScript, JavaScript, Dart, SQL, Python) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 626.8898 cm
-q
-BT 1 0 0 1 0 2.3 Tm 11.4 TL /F2 9.1 Tf 0 0 0 rg (Backend:) Tj /F1 9.1 Tf ( NestJS, Node.js, TypeORM, Prisma, REST APIs, WebSockets, Socket.IO, JWT, BullMQ, Zod) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 615.4898 cm
-q
-BT 1 0 0 1 0 2.3 Tm 11.4 TL /F2 9.1 Tf 0 0 0 rg (Frontend & Mobile:) Tj /F1 9.1 Tf ( React, Next.js, Vite, Tailwind CSS, Flutter, Riverpod, Provider, RTL/i18n) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 604.0898 cm
-q
-BT 1 0 0 1 0 2.3 Tm 11.4 TL /F2 9.1 Tf 0 0 0 rg (Databases & Caching:) Tj /F1 9.1 Tf ( PostgreSQL, PostGIS, MySQL, Redis, Redis Lua Scripting, Supabase) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 581.2898 cm
-q
-BT 1 0 0 1 0 13.7 Tm 11.4 TL /F2 9.1 Tf 0 0 0 rg (Cloud & DevOps:) Tj /F1 9.1 Tf ( Oracle Cloud \(OCI\), Docker, Docker Compose, Nginx, Caddy, PM2, Cloudflare CDN/WAF/Workers,) Tj T* (GitHub Actions, CI/CD pipelines, Git) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 569.8898 cm
-q
-BT 1 0 0 1 0 2.3 Tm 11.4 TL /F2 9.1 Tf 0 0 0 rg (Testing & API:) Tj /F1 9.1 Tf ( Jest \(Unit/Integration\), Playwright \(E2E\), Smoke Testing, k6 Load Testing, OpenAPI, Swagger) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 547.0898 cm
-q
-BT 1 0 0 1 0 13.7 Tm 11.4 TL /F2 9.1 Tf 0 0 0 rg (Security:) Tj /F1 9.1 Tf ( JWT/RBAC, CSRF protection, rate limiting, HMAC webhooks, AES-256-GCM, secret scanning \(gitleaks\),) Tj T* (dependency audits \(OSV-Scanner\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 535.6898 cm
-q
-BT 1 0 0 1 0 2.3 Tm 11.4 TL /F2 9.1 Tf 0 0 0 rg (Integrations:) Tj /F1 9.1 Tf ( Moyasar, Tap Payments, Stripe, Taqnyat SMS, Cloudinary, Resend, Sentry, ZATCA E-Invoicing) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 515.6898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 513.9898 cm
-q
-.7 w
-1 J
-0 0 0 RG
-n 0 0 m 496.8756 0 l S
-Q
-Q
-q
-1 0 0 1 49.2 497.9898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (Full-Stack Developer \226 Freelance Contract | Feb 2026 \226 Present) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 486.4898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F3 8.8 Tf 11.5 TL (Upwork | Saudi Arabia Client | Remote) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 462.3898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.1 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 61.2 462.3898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 13.5 Tm /F1 9.1 Tf 11.3 TL (Architected and built MIKNAZ end to end across five milestones: a Flutter mobile app, NestJS backend, two React) Tj T* (dashboards, ZATCA-compliant e-invoicing, dual payment gateways, and Arabic/English RTL support.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 439.7898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.1 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 61.2 439.7898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 13.5 Tm /F1 9.1 Tf 11.3 TL (Engineered a zero-double-claim voucher system using Redis Lua atomic locks and PostgreSQL row locking, keeping) Tj T* (claim processing transaction-safe under concurrent requests.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 417.1898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.1 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 61.2 417.1898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 13.5 Tm /F1 9.1 Tf 11.3 TL (Designed a strategy-pattern payment layer for card, Apple Pay, and STC Pay across two gateways, with HMAC) Tj T* (webhook verification and idempotent payment-status handling.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 394.5898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.1 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 61.2 394.5898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 13.5 Tm /F1 9.1 Tf 11.3 TL (Hardened the platform against IDOR, CSRF, and brute-force attacks with JWT blacklisting, per-identity rate limits,) Tj T* (CSPRNG OTPs, AES-256-GCM encryption, and GPS anti-spoofing; closed a Cloudflare origin-bypass gap.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 371.9898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.1 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 61.2 371.9898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 13.5 Tm /F1 9.1 Tf 11.3 TL (Built 200+ automated tests and load-tested at 200 concurrent users: 152 ms p95 response time, 52.1 req/s, zero errors.) Tj T* (Audited all four codebases before launch and fixed payment and notification gaps.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 349.3898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 14.1 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 61.2 349.3898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 13.5 Tm /F1 9.1 Tf 11.3 TL (Deployed and operate production on Oracle Cloud \(Jeddah\) with PM2, Nginx/SSL, Cloudflare CDN, and Sentry; wrote a) Tj T* (4,911-line OpenAPI spec and handover runbook.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 333.3898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (Backend Developer \226 Freelance Development Team | Mar 2023 \226 Oct 2025) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 321.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F3 8.8 Tf 11.5 TL (Contract | International Clients | Peshawar, Pakistan) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 297.5898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 13.7 Tm /F1 9.1 Tf 11.4 TL (During my Software Engineering degree, I worked as a Backend Developer with a freelance team, successfully developing) Tj T* (and shipping projects for international clients.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 295.5898 cm
-Q
-q
-1 0 0 1 49.2 239.0898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 48 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 61.2 239.0898 cm
-q
-BT 1 0 0 1 0 47.4 Tm 11.3 TL /F1 9.1 Tf 0 0 0 rg (Built 9 backend systems from scratch in Node.js/NestJS and PostgreSQL for international clients, working in client) Tj T* (GitHub organizations through pull requests and code review: Order, Inventory & Payment Engine; Reliable Job &) Tj T* (Webhook Platform; Usage Metering & Billing Backend; Booking & Ticket Reservation Engine; Event Ingestion &) Tj T* (Analytics Pipeline; Authorization & Access Policy Service; Durable Workflow Execution Engine; API Traffic Replay &) Tj T* (Regression Platform; Geospatial Matching Engine.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 205.1898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 25.4 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 61.2 205.1898 cm
-q
-BT 1 0 0 1 0 24.8 Tm 11.3 TL /F1 9.1 Tf 0 0 0 rg (Commerce & billing: prevented overselling and double-booking with PostgreSQL transactions and row-level locks plus) Tj T* (short-lived Redis holds with TTL, and added idempotency keys so retried payment and usage requests were never) Tj T* (charged twice.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 171.2898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 25.4 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 61.2 171.2898 cm
-q
-BT 1 0 0 1 0 24.8 Tm 11.3 TL /F1 9.1 Tf 0 0 0 rg (Async processing & reliability: built Redis/BullMQ queues with retries, exponential backoff, and dead-letter queues;) Tj T* (HMAC-signed webhooks; persisted workflow state so long-running jobs resume after crashes; and batched writes for) Tj T* (high event volume.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 137.3898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 25.4 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 61.2 137.3898 cm
-q
-BT 1 0 0 1 0 24.8 Tm 11.3 TL /F1 9.1 Tf 0 0 0 rg (Security & platform: implemented JWT auth with RBAC and policy checks through NestJS guards, replayed captured) Tj T* (API traffic against new builds to catch regressions before release, and used PostGIS spatial indexes for fast) Tj T* (nearby-provider matching.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 103.4898 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 25.4 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 61.2 103.4898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 24.8 Tm /F1 9.1 Tf 11.3 TL (Engineering practice: modular NestJS domain modules, schema design with versioned migrations \(TypeORM/Prisma\),) Tj T* (query tuning and indexing, Jest unit and integration tests, Swagger/OpenAPI docs, Dockerized builds, and) Tj T* (post-deployment smoke tests.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 87.48976 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (Mobile Application Developer Intern | Aug 2025 \226 Sep 2025) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 75.98976 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.7 Tm /F3 8.8 Tf 11.5 TL (CodeAlpha | Remote) Tj T* ET
-Q
-Q
-q
-1 0 0 1 49.2 63.18976 cm
-BT /F1 8 Tf 9.6 TL ET
-0 0 0 rg
-BT 1 0 0 1 0 2.8 Tm (\177) Tj T* ET
-Q
-q
-1 0 0 1 61.2 63.18976 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2.2 Tm /F1 9.1 Tf 11.3 TL (Built a Flutter fitness-tracking app with Firebase Authentication and real-time Firestore sync.) Tj T* ET
-Q
-Q
- 
-
-Q
-q
-0.0 0.0 595.2756 841.8898 re
-W
-n
-1 0 0 1 0 0 cm
-BT
-/F1-0 12 Tf
-14.4 TL
-ET
-1 1 1 rg
-1 1 1 RG
-n
-378.1388 768.0898 34.82 10.2 re
-f*
-0.05 0.27 0.75 rg
-BT
-/F1-0 9 Tf
-10.8 TL
-ET
-BT
-1 0 0 1 378.5388 770.4898 Tm
-(LinkedIn) Tj
-T*
-ET
-1 1 1 rg
-1 1 1 RG
-n
-419.5028 768.0898 28.808 10.2 re
-f*
-0.05 0.27 0.75 rg
-BT
-/F1-0 9 Tf
-10.8 TL
-ET
-BT
-1 0 0 1 419.9028 770.4898 Tm
-(GitHub) Tj
-T*
-ET
-1 1 1 rg
-1 1 1 RG
-n
-454.8548 768.0898 33.812 10.2 re
-f*
-0.05 0.27 0.75 rg
-BT
-/F1-0 9 Tf
-10.8 TL
-ET
-BT
-1 0 0 1 455.2548 770.4898 Tm
-(Portfolio) Tj
-T*
-ET
-Q
-
-endstream
 endobj
 6 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://anas-portfolio-77b.pages.dev/)
+>> /Border [ 0 0 0 ] /Rect [ 409.721 794.8098 433.1962 802.4898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
 >>
 endobj
 8 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 11 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
 >>
 endobj
 9 0 obj
 <<
-/BaseFont /Helvetica-Oblique
-/Encoding /WinAnsiEncoding
-/Name /F3
-/Subtype /Type1
-/Type /Font
+/PageMode /UseNone /Pages 11 0 R /Type /Catalog
 >>
 endobj
 10 0 obj
 <<
-/Contents 11 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Resources <<
-/Font 12 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
-/Parent 2 0 R
+/Author (Muhammad Anas Nawaz) /CreationDate (D:20261209092434+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261209092434+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Muhammad Anas Nawaz - Resume) /Trapped /False
 >>
 endobj
 11 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 3275
+/Count 1 /Kids [ 8 0 R ] /Type /Pages
 >>
-stream
-Gb!#^gMYb:&q/)-eB?,u)bD8PGJDh:SCm<_Q@`KF^U2(J`%f6nFH]`>jQ#u6o3s%VLDj_,/-7)[89S"*3`U=&)2Hr@j4M,[2::ZIIQr%tEG;j(Vq^Lbm#!-r2h/P]niOIYQ:lj-]@@p^L3Nohg@g\9^;88n\Y.^Bd;4g(>]SQr)%1V4\YHe6gWR]`2LS6)5A9a4?N28Lr+KS"C^iuUXT<9XrA$<Ts8G`'5HJjG^GR#'qY1]OoYm("DIoYJDb%@EY''Fn9bP#Q3hZf1mF.jk<pR0CStrtp,R^I#oPeoMAMY$7jK0K[dPna7:ZSs([s\AqNJs$hh=dD*>O1;lo<C[#f$O9WYcmQe4:T3j1_JRhS]N5sW`\NjSHW2C$&uh&p1Y-k`DWl7j#=O_O+Bkj`*7SQFj>+6/LP`pB8AE0C@uXs]^.<XjKQZp&'eSPSV^t]]^P:t]XE0b;hW5C@40r]`i/VU=\12nddk]uS*!E`o'Q.g/M4>5'CI!h,15>p&c'iXb6SW8aJX;%KSdBT!@TBL@OlFM;>e`ph8h6@lOQ?XT1kud`3NLHf[l8Tf0Mg0Lh,/BCYhUG>YaO417ch7h$)c;T\25h;bmX<6>I<EPuuE\860i19X</gqXFms)IQ9IetPJ)dLXRjVf:qtA%(`lnfFWFeV($[.J`U[6K[u$kB@58`PAO-m4qCC%bY!9^:09^UIl1$hDP?[2:n._a#"QD74JAF_r+,OD&+f;4Z3s*,.!B":AcIOEDDCn-+HCnGZr82XAhd[UKB%SYg6t0_K*I:n3dnfW0.&0>`/l5ie&>,3A#s,YW#J?VkscJ8[/c<+Bm3JWFn@i<$FXAiC7VmJVbR-r-N/V.58S#PS==a1c5=#&)45c+`jf$@%WrN[2C1hK3BeF%pP'[fNAEmdjDK\cm0aH5shE&4I*prYE@WAGaH6/#_QY\3XmBa:CWBj4R4-+2ZTp9Y3+)PFT^JHRNAb1X0<)ShQYNo.#o#Eqr%68BO>d()!Rm0>nDI2Ih"4sU.Aup.O1k-hF#siN?g,>&ijB=0c?GG1e`L5,3DTE(6V^K$oD/i7IX;%^[RU]EcA'5VS'.005)Eh-'BnKBJ*?eE$'ibobSd7TYW6qR38b&'\UHR)5B%2a?u8h^5\RU0'Wt92R1G2A_67"e`i@1i\83K(t^3<;s^+IRQ%SVSE?3MDYkHN;39G$#>l\3g4kQ*R/q:3D:T'KN=M8TK]ZHT%-L'&<D]St5da'DmI(49mt9[g3\NjCiamBN#I3>.JuFOE[P$HV*r;kL+n#sVXH?5bFiJE*_h19^0sD2LpJLu4T<9$EQ"'`FdbL@0`CDp1%9R8Z6=+oj,Wnj@;\U%fE]U`7D:*6BL3dMm3F^7#MpBlJ0%1,t<lZd(2r+>e<nF$+*.'5(pD')<VK=:V$==;n14-oFX7Q?@14'`>Hk7LqG*(@g1q`9gRust[Kp?qP<.n[KAV`<(/79/i2A_)9Wd8Rn86KVHN*5i$mJZ^qgLk)3%E62ONRC!/V4lYs*JFjVeuC&MKj!oa=I\N2ZH:(b1iK^oNkb"TjMjIgA(A@YJoS@/iY[#GVEh@bNOHS>Y`'I_@8'$a$BXIcPS=2d46?0hg?i*\!%"4QABG#pc*4Lg&o`;)KPGR5L1#CUL(9NJ-</#0ctbbB,$T][9QD%>O#8@$R^>?o@CEEH$rm/$q"g7e/2DDoJkYKrgs?C7jeBg[/Sl:@@;0#M70"q8'F<%oH1'8fZe[2\hS\DP`P=[J1k%'l=dt#Uq'p*mV30Nts!u"(.ZY\bOPh"Tb2U^ooX1u8a=u]6aqGp0!Z?%3T,$skm0m7<48c'^,+>U+M3]YR0NpZ6a]P_,)2MX.(;VoO'#mPJ*^t*:pa5,)D$]DtIOQ0B(j,Apae)c??YUe7*P."HWN-6sM,64)YqjPW%Q:uH_B^$s9=6lO/Mo4f1fpVdZC"9@S^+(5XD\PoY@]h\S3X,E?3-/pW/.odGSl6QUs%D`\;%k\<lHIF9k+QV*N8pcm@I\P_:RsDB>&DgPqgOho3Ns2#Y?C`N*W!,O!4I'$4Wl25LB5+c+'5pJ9JujH8XRQ]!VXmhsAAP,Ti0MR]S:V9thlNZdW'4Y48L?DY4K3bDLj6B\@42SG$VM"=b@t";Rr6T5U=oZ=bC`*o<EBBnFTNNO?H"4^i4u@0Yi'i+o-9+t].l/p#,Hci*ZcbH:T24g74:/t-n8Q.slDbKmMl*H>K%39\I7!fp:),Zm^B??UFmUG#HF_ratqSmJlg'YKBSFr$Ui8>$?^.`Ji1.`<&!\4e+t)f&\mGA;oeT5aB3SWt-rOX%)W"]g5FC\;bdS\_Nf3[=a,#52,L-sbqK?oK#Yne1V^_n:?(BjNMaBj-J4p7s3s:4W>,G8JJbkT29/:gul_S>o)n9'=QCo/r2@`c=q*AAtDZNId0b3]Hb?O[h[$XK\:9S\A;9`p3f7ath/Cdp0qFARZIAFaD=CY7Yqi=cK[L"n(g&g-OZb0OI5$fLcVCC1Pd=>I9u25-WPZ$<2YXrO"U9IQef:IXto$V^GtFdEf/3&``;B@b"t#.t;i5YT:Yu,EK7$SZ(il`S9(4;.C2%"fg^%$b&*6L\C"n7QV%>s3RuSj3"$==?0\Fn1199IJ:Q(-jRHPUm?:L_JQqV^h;ZgF%ie9NdTrb$r51g6/bq>Y*mEE/g%m(V")P8Q"GsEX);O'T\o(Fd*8H3H<;]`^J5sHFU;>'PK5(X'5>C:UE!P*bG&6eV#4+?akoNh5kE+G*].cQ[X,Aa#>B=Xa'X0X4$!0p5+,^3hUEE_s.L798G2pgd%4!HWYW]GJ3akG![=Dh2nDGTU/![N/]kcX<=Pj-3@&pM=;2LE;D\`A;8FU>gF7Q.=FqK0okHc/1]!(X@.r$k0Fsu^[?Q`mUfe$!h'`fVIdW[]EXk/e<XnCCcJ./Pg[/*SHld[WVoQ/tj55S"o%GkPc6R"[d;dEP^[QZ+7q=88Mg6;+kE\oLm5U/+!1^]20nT"$O_&(\i'mR<(FhQ?.PE_9NNT,:f1s]O&E<u_n.AHp7,9;L1T6)hodh"WmUm@!(Ki*8r*K],5H<f1YG@?1lW&W8&$C(rrcU*sQ2uBq0/J86:9TM>lYhSJVB$5IZQ+!LkMe=EG[%MNDJ+ah[e!QM=m%P1:-MJ<`"TjiDmLYi3`h-/aPMMN5J"7OFPIo9A&ZdmW13kK2?!=sF"q1mk`)p,2m6*DlK%++Vj$k=3]9"K)>dLf1pZ9nKDqJ#TcAi==WK:hfc,K<g/!do"qc6G5AYr.r"$ERRq_~>
-endstream
 endobj
 12 0 obj
 <<
-/F1 6 0 R
-/F2 8 0 R
-/F3 9 0 R
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 7000
 >>
-endobj
-13 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 377.5388 767.9898 413.5588 779.4898 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057www\056linkedin\056com\057in\057muhammad\055anas\055nawaz\0559730a8287\057)
->>
-/P 4 0 R
->>
-endobj
-14 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 418.9028 767.9898 448.9108 779.4898 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057manas8938)
->>
-/P 4 0 R
->>
-endobj
-15 0 obj
-<<
-/Type /Annot
-/Subtype /Link
-/Rect [ 454.2548 767.9898 489.2668 779.4898 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057anas\055portfolio\05577b\056pages\056dev\057)
->>
-/P 4 0 R
->>
+stream
+Gb"/+=``?;Q@@/`ka-9<@hKscY4Bc_'P5`p>=A=6DTXUaTLg=/d0LN8FSWu7mrUKR:kE@LZ/f+HPGBCZB_HJtmjnp;[ICB%rpQs+HTP_m-T8:O2OcM7D7/'`P`9=jr:u7f7_3HfD`Lk15Nq,HGgK>!P/T*LY$FeX$!*G9@CAgm@'YfabjKVT<j1&iR$l81c9AraSt-=Og$jAKA`ps,_r#rTZTm+/^KGW%.!G,"rnZ7!DpYosK462i)mHHqJG*A4I7uD0lUcD'HU,396[&.BMZ'l699Ck&RO8Pfa_ubfit;1.Gf4O7aS@sf!Zq?e@`<uHo&L-R?4S%<[N%30SW8VB^G3-;X4>0R4_D7i+(k2rjJP:c,Q(-/`ba9)cF;X6g&(^DYC5S3-J;XYJ_UlYLBb/>m'j(q?p@;$X'79c:P9\6hksTFlJc>:SPCf_LSntb&_t%q=0Zl7>.m45/ZZe?Gl#6-HM-]m8H#i'*N*O1]hTAnKPXgJ:V1PQh=$/nCN[k(9846<E,^tq@<7lWmtOQu49OaM)b5f/&gCcM+BpVq2;8D.UeK(%p_&K1&<S?mFWQ3b&1o"E5"h5.*7H!L,5p<?!ZA6lkL0VK9aJm6,bA\JOk3],co3js-<;RbbCg$r-Ba26[s4i@L!mkW?APG`[))<tjusSqp0lZ'aEheXI:<)*a&dk>=Td!bAErWI0[DEt6s->>+q`;]:2,e3Uj<Of$26d&7\S%SMnR(q1;,0`,B##YFuK0:q=&S:Y+B9$g[pfu<ot6`YW1\TZ"0\kO=^VGSGN=kn`3/I2f]qdVLsiTEAOSCbS.N:pWjLk).:T<#L*tuKpO/Q[_Zd:bSNnfo?Bm++I!k0J,ktC_0ciM;E`G5P0lVE@M7HnA5"R5$r`"6@;m_0*/QTK!G#VO4OL'T5@na:c`u8k8*-Gmnl2G'cj-o"m=1;@%>I/t2CoFjRH[*.F;&qYH\kEpQ3AeT^<0")#YLK^+MiU<B,N:j7tIT3gqYIjk'0Ya@LJ48'6RKIQ'NjoZQ\%[KOiB^X(-#d<oIch4<'@<T2.qPbl='#Skf$`j&Xb,)nPBD^[8^hHu$<aqkj7T7uNlj7!bYP>LE-H2VZ/Zl6S_)M>=r*H1CbdUnPVhJm<3!V2Y*heF$L8kNNq5X*)0hHUbDGWRA02MlSZ#.LFN<L\d%/1H)n9i7TJt4dDCkoKrRe9eLCd:U:7i3=O5_CTu]m^\9"U^1DM\IZfm__AGNj?a2D4*JC0L9R!Ve5G@C&(jtL-^c+d4BuNtUO^Q5XVZY,s^fR/Q:(IH=^RlgS(4!;8+68f%r0jN-`CWN=p*a+o*2RC?l1]B8m/:a![B&Qt43]e7U89\jR`B1:I4+4gChqCIq?`B$a6o#-m6t8-qGh=W4s+$g-D,dAi03(E`D8CTX&u7WcT,7fQNh-^q\pOKb\?9Zc9q/]UZ:s`:W&A`Z@/rB%ApB:)_)YT^IOL*d4pQ3(oBo.4UftiqS$1M!It(?1[PfoIcs8GiBQ6\%fJ*hZGQu:G+nj:;;a4jRro>pQ8E"9N9R\59&9h3/,[UcQ^s<".6k=u7>-@KE6T1,OmG4LODDW(oV5-?2lo*kVqL%ZgYiG1SmItLP9r5gI0bTM$A2?O2uNYk3+?ZC]p/'lg_c'L9rHHW^)Onq^tg=]A#[Knjf1Ne/:oDer$E^f^rJdX!Hg;Zr-FZllqIH4SC2A=I/\9Wft0DJB0Z@]'irkAoU4M(PVDrma)KB/8=4#94Cr%%N&Ee.e$H$9hB:h"L6OO6R4o34l0mMbZdFkoS!3&:!o$5']k?W?<nI<On9FlGQfG-gpj=pT^RS5*mce&cgE'J*RHNu_f<KY0!("SR/JYQOpS,D<lW_Z-QF2`^D-sQX?u>q(ldu:,&nc](UHHd4:r.sE:rWhCO\%'2hSY"ec0>*Z,PsKr`NCNlY^r#7SK:XiU<sA,1T0>Vfk1Qi]1bb-Z>CGd1\fgU=q#I:C)cTS:h1E_99+-Y]Bscpk^_lkW'r-*q\4;G_D&gfiMRRk_,?"<G_A3%2Iu%TX8o\LV(cdYLs!3L4oJD+ISRq(l9LoH_ih%(D.Vh8h<V$DYsR9O#5d'<=@I[i+rk8Z!G7=gFo9$;/TcZJS#MRlZj6\2$"QBRV\6["<;9?[l"M$7?pl;?g;YKd5];tCWE",R=-"n>O@nT_*suX[m)"`51^VV*'YM@HJqR*t(jHW5iF!;FTh;<h&I9L/9a`$+@-5iNC0SAHXVo$SQJ;:@B'^\3E<_+W2g28VD,iB(N#)%c=cAP4LlbPm?j)Q"nFbSf$]<U*pC.p7`:[I&<?;!)Xk1U<%0:cE1M+%A<bL?VQ:b^-L'bU)31RX=VsbM&h='^:;]XLH[gn52P?XUWhpoO-*"Qak';8+Omas.]Xl0_Hlj-Qb-&trn7V?>5.2A%\Qp[:o$BZ0!)M%Po[+,:\Co&=4`oFR;!mMnseR7'6l9L@)4C)8dT(o;$7?eLC_gmBBU)=XN$,A7X@?HtO1kf''9j2/*>."+-.Nd$g'pH9t\GIsNQPA&V1ll.7A:*na*<>;H*IrT)UKBbq@KQEV'%ungIN=<C(\1s6k/)3ucfF?!Tcf,;#s?Amh5#pbgH^oJEigDH5XPgB51HpU:jT@0oE";KP]GkcROOj:Q33<u0Y%dIK7l3L2ASt\+)+5,5j%GpAH%0K4Vhb9L_NG0Muo<aVAXH<eYj05"D9\A-/gu-,U/R7%Oi:)dGA@o)poa=Sdf.6MPBfFe]<N^d0+NSB2d[uI"?f,UQs&\KE/;?AP5-Tm(.Em4Z`r,h4JF@%c2h)+u2a81+gZc491=NPN.QO*@R?bFHU:2M';@b+?Cn'<"q]!af\#/%5$,X,CEZ.P_q4gb&/FsMY!a4=6K&)`U%V(We<t7P"i#f;-NACjV0qcTUEetc8"XSqfG!j6CB<CW2(=W6Lt1Z@hWo;Ges.;3]esm;\,O-N"%h1m^-0$&MZZE3LOd-=f3UEci#3h8LINuWbS'%,(\:Q3t>Jk/08o+fH==]$C+"s+O7<0;YEHhS.#uC8Kng?FAm9VF+tk1,q%a2$_>bX(1=I&H$u5R%_c>L&c!>?d$R@9>@dioe,>MTqGt3\Q2%'XL%)NjPe%,CWd#N`h8t7s&AHJWT7>CSYL6Z*o6!$`T&._:)2k81#&i-T;:(]<)["i4;O4B)$F)E'Sf16[7)J)j,`f*:Ii`Au&1\4$obb.qJ-`kC`\mSWLB29M>b;>:H=!91%'4o]D[Mj:B07?1lfpX$TY48QG?.66:o%=2HGIeI:?>6Gd.B=Q0^sG$m5ft+pP[Q`8:N^A0Cis?=R^Z_XU!O"E1BjpMQJf2$`GNr'EC8"?P>p!!U2#V+hKC2-H)F@_NdE[&@CUA@3HYXqKd6heb'Fqjgo3,WM/`=@BC<>KNc')p\GXnWReY'X]Fo\k&&_M(#LV1_;;$lm9'YfMoV'C83N>%R.h^Qb"%3kjki@o%hbe6=JMn(;,Nc=M1(dCGSGPURFl@^QE$&Nn5RSmcbV!<JQO#1el)ID`k+p=>Ke[_%=;*ND2kX0!GY**!G'G=aD3p;A<>QBJMV5sa-84[3tn$JX&nY)&/%eiAEaPMM_F9aZ[g2-.c6`NC.D=+1Su`hE>Okga60YY&>[rhJX<Z8;n"/0b/#dXQ9ZX_!&R_J,H)Lb*X!Oj#9G4G%]I'>%V6[_foNlR0Afp!*5jDee3nn:!MpA?Y(XrRd(&I/h[,\P%L6Cg)0(t&UhA@2`U0g<FmCi#IglJ0,+lm^lDUYV^LGf`4%E+B5pV6JP=nT'Asu<mktp[!YYDahXh7\D+"_"/R@5:e!#&5K+n0dbra\aG-2AnY>0>2NOENNDe_Zem^8R]RnErb^dM`]l-,_c9Jh9Smhp7SWPp3t47*$Q<0&Bh'A3iJ!%8#3uTQ[NQkk]l>)QImc-,=n^6]p@3+dJKiQ9ipg:tLjJNf6>@H>:mD@#-JOVA'k48BE@'q7K8a!Tf&&,p)\;hl'AQBgTP.(A3E6M_n7DG[4tlKj^-l"b3:9'At=>e7:%&qEnSeKTG^>OP$(hJdkD?[$L-ba]'5&3WUqc:15$UCahA4bT>bjq`3cl<k#4YqdVWT$(jDO:S2YSHeDHL!l;#`^,of?$6eq3WtrZl#We9?9iN'2P_c`<!]<MU$M/,i_]m^cSjZ^+b38D`H?"=DX"n1cMD-duCYeTH;Wc)"/gi*m<uGd=RKR)\^%n=kJj!%&B8*;m,%#^PgmW;l+A].!c.MXjYa)JIq`..u)YH+c(Q/BrkU.^M#fCW"<es3V;&$tC&KemEW_Z3[;XeA=Tg#8"RYt].6!DWM'bnV`KJ',ZjA:&T:oP4V#+(e?;.3QA/QDqWlJHiJREs'^WX__gS?s_^*u7_50>4aV'*u;Zhag&N#[!NQ\)e*cWWILTPE;g-PABhp[?/QPoISU>iD<$gZ)B3P&c$=<WCH^0*8FpPrGE5&%.f/[B68)K(%L,<VE4PY#<0@nKuiG9@_+Xhr4=udmUL>3DBCT>II?JkCPu=AfffqP#UZfJ&Y_TL4H?g1T*1!Cb:petj>ngUa@'uQk#J2)N%?E'l:302gg9/p6N3``'0_@FZb7B.DQd?6s673&D@\elen]\hlKU%(p"P3tV.\h#M-gWI%XWPjLo/IjmH]&n6']*kgFXn#kOS=.Q+ZMB+)1lB8t0c"\oZD$g>LukL`b6;nT6k?DHjPTAph`rgb[K;]-YGAYe:7YV52Ja70i9\A$>BGqZt?E\I.RMO0@U5#5oS\=Kk^1UbSl"\4l[9Mh4Gff-O*B;q>JS%@_=ir[OQZ9-cjk^C;)1\k=IQ^am[82=P!",KptIHf:FLX`UUE!XQK$`XdDNJP5sV5IUd-/PR\8/G&5%54BdT6H$\S:,#u,3qS5GROW9I_\im]>F!>\EZL$JWL!l&+`,CO%[1rIT+YY6ALbU!k))[!ileY'S&8BBoMl^AM?JPCD#':q<u"rJ-@&O&aCIaV$plG-0o-n^;t]s'O9Ur`:d(<FGm&NnZYQk#b6@P=*))P+6#KD(XGpm-eB]8W-;!.;4BDE[C'5rq#^"#.&e2TuHs]j^5WMEpQ53cV)PjC>Pk^O&A"@Y@AI[p'LG*!P/?W"nl&O."-p;#G`'K;"V#j!26t"$U<etjsLR>;qQ%rMhbkSTK5o1hF>p)O/M4f9pn'i&g8[JcV'KO.S-)/>SCAogn/GIjplU$b]]r39W_n*OY;Uk*a&bUOT#Wi.OTo/5qM=;2a-M=,S;r'Jt@Vr%9H=*Jfls?aHZ[A=bF\5Q7T5kpRTLB`N'kH%cdOs:\_'#<a6%,S7ApV=H'j[\]UpN5^[Pdj%I=B\e6@#2%,1'5N1daOM2_$<d;`j1TR)1J8V._Td'"WcS:kcXR"b[IOc:F@iB*E:D0j0@^dA;$80&fj-dNOY$[b9\4L#ME&'^TqR<ic,7.!U(NlMj`Nrrj,'FKjJ[aDUtda&Mj'>r7t,Qn(\$>LKt$[=XMP:T$n:oL4=;?WUZL;'R<J,r!IoY0JFeVA>h2P-n!]OGZ"6ZV)'+!!h=lUmcj';Nr*X%`pKXJLn,>ANBIr)Rj4!Ir[Gf8juVp`<B6o8m'gre*hAf;-ebU@eZha]>0C1r+J?@$X`"rL)*A"4i0aCX!!.c)!]R*OUm[rENGU:R_VVg+BdY21/^<6\C1`g&QiWK=Dk>t:H(!=;I0S/54Ga_$#rne"qNOA0*NP^fUlSlV.p.o+m?(P$@p=EjcBB<E`ruRHXD_=UTM/U*Z3i%X'jNu#2IZ*07Cq/V%uE_WCX)t0Srd,f#48LcJp'=5`&/TH>)Kl=.YMDQV5*$bNaU,EoCd`h-L5,-HcgHVGbNf!fe;$$e-=XF0D`;lPh)^Z1HSUR;!^ig!:)]Z0\*Ae&lWkTWDk&$DMg_dk&Vk`FWek9gq$[/u>RZ)=40&'>OfPD@XCEZQp?e9N*e-6CRB:-E1a=MVF$0YII$r=Er43=P`g!Rlt^@f*ksk?C],Adl91Y?Hm'g.^h?]&F(M`Fo@Zb$/GTXDN<o"):Z.(^%GlS7U,?21`,OkgtU.rmACG-4DPnL?,]mcjUHKH;'S!uU,k]"DPg#V]j1lNC@Hr5mo[8qg^uN2Tkp0@+k9_qqLk>LY,k1GF!Z4g43,]8nnF@J',3T]I#Bo4c!UB*Q+1ZirJ+1TVM[d@(L_Z!HT/iL<!FDCc?:9j>Mg-.,?j<GGZ3OgHM*+q'9sB$M23bj'\t_?hM^RIgobF8H`[>\J&iiL+]Je>e`T.r="aT&'Ws,Jl8eOE1I+di/l$[apH+DSWq&KCSH4'P&gJJhXM/Z%%aM6$9Xf/OD4K@oFRk]%2c!G[:YGZ=;R'EX!e:ga61QE(THKn!QO*^U][Kqm)N`+-FF?lNV>586YNfV!VH`;i3n`b`\(:"3C:C9>m4I;[FKnh/,lK6>ia,Rpq1#[kp<5N=;A%Ng=qC7N^2RC?@arhi+::b11X.h.84?4QFJO._aNdF-9\j8aBfW3@'`H1)U/aaFhJ)Xdldn12-uc(_m'3SL6N3O%eZdeoh0re_)"I)ROSasKc`ADugKIgkjkTs'e]7^;$*<T0:oeASJ+=?:,-.O)U,?k31>QrhMeVVFd8k`j2PJTG9asq0BsUa2%[n6XJ5R4*FgUGV:a0#P>`f59CdNBn\%:ArJr?6>l'>F3;MLo[hC;F#&ldE6@,^u'/9`_"<XTb*UdDh5Fgb7o8D`[%=N8B'8&O$@id>*"U$l"upcIrDZ3J!'G&8hYhD\iTS^u\_pf?0ZZ$5ZD0_5>[\!ZI=)]Oc,(K:#^$<333Y`YH^ac*oB@u0&0_/N2`V_5rq%pp!LIAKj'GkWg^;u=M^=>Uq'bpFeOc)/217\*k.Q)F5Qh5BK#!C#=f#u+.CmH!XP]bsMOl%d6CM<t\G4s(>W&0?:1_bX2hoXHPT)jA6$Oa6#S/Xqu,:]i3sO6YOMh&g5qdUN".147jAoq0<]e)C,7O2H2%r>f6_Fb-I^^qiJFhqdM6Q]'(YnKXcg^>])HnaduK%bfdrI45O#jkg@MB]/~>endstream
 endobj
 xref
-0 16
+0 13
 0000000000 65535 f 
-0000000015 00000 n 
-0000000095 00000 n 
-0000000161 00000 n 
-0000000210 00000 n 
-0000000484 00000 n 
-0000010826 00000 n 
-0000010933 00000 n 
-0000011040 00000 n 
-0000011152 00000 n 
-0000011267 00000 n 
-0000011469 00000 n 
-0000014837 00000 n 
-0000014889 00000 n 
-0000015142 00000 n 
-0000015347 00000 n 
+0000000061 00000 n 
+0000000112 00000 n 
+0000000219 00000 n 
+0000000331 00000 n 
+0000000541 00000 n 
+0000000721 00000 n 
+0000000909 00000 n 
+0000001024 00000 n 
+0000001259 00000 n 
+0000001328 00000 n 
+0000001630 00000 n 
+0000001690 00000 n 
 trailer
 <<
-/Size 16
-/Root 3 0 R
-/Info 1 0 R
+/ID 
+[<08d9679bf78782ae2d603ac9bcf241ef><08d9679bf78782ae2d603ac9bcf241ef>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 10 0 R
+/Root 9 0 R
+/Size 13
 >>
 startxref
-15570
+8782
 %%EOF
