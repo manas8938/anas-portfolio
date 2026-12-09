@@ -45,7 +45,6 @@ const Hero = () => {
                 { number: "3+ Years", label: "Experience" },
                 { number: "152ms p95", label: "API Latency" },
                 { number: "200+", label: "Tests Written" },
-                { number: "🇸🇦 Live", label: "Production KSA", href: "https://www.miknaz.com" },
               ].map((stat) => {
                 const content = (
                   <>

@@ -2,6 +2,18 @@ import React from 'react';
 
 const timeline = [
   {
+    title: "Full-Stack Engineer | Custom Development & Deployment",
+    subtitle: "Alpha Tjänster · Full-time",
+    location: "Stockholm County, Sweden · Remote",
+    period: "Oct 2026 – Present",
+    bullets: [
+      "Build, ship, and deploy custom full-stack software solutions end to end, from requirements through to production deployment.",
+      "Work fully remote and async with a Sweden-based company, communicating directly on requirements, progress, and delivery.",
+    ],
+    tags: [],
+    color: "purple",
+  },
+  {
     title: "Full-Stack Developer (Freelance Contract)",
     subtitle: "Upwork, Saudi Arabia Client · Remote",
     location: "",
